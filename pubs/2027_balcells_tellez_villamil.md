@@ -1,4 +1,4 @@
-### Generational legacies of authoritarianism: Evidence from Spain
+### Media, public opinion, and polarization over historical memory
 
 [Laia Balcells](https://www.laiabalcells.com/)<br>
 [Juan F Tellez](https://juanftellez.com/)<br>
