@@ -304,6 +304,7 @@ pip install xlsx2csv
 brew install httpie
 brew install jq
 brew install poppler # for pdf to txt
+brew install ncdu # interactive du for checking file size, rm etc
 ```
 
 - Probably want to switch from Spectacle to [Rectangle](https://github.com/rxhanson/Rectangle):
