@@ -4,6 +4,8 @@ layout: default
 
 ## Book project
 
+*Book contract signed with Oxford University Press.*
+
 ### Memories at War: How the Legacies of Violence Persist or Disappear
 
 Why does violence sometimes leave deep and lasting political legacies while in other cases its effects seem to vanish completely? Victims of the same conflict, living just miles apart, can end up with radically different long-term political identities. In some places, memories of wartime atrocities sustain decades of opposition. In others, silence prevails and no political trace remains. Despite a rapidly growing body of empirical research on the long-term consequences of political violence, we still lack a comprehensive explanation for this variation. Part of the reason is methodological: the emphasis on causal identification in contemporary social science has come at the cost of theoretical development.
