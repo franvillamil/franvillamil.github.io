@@ -4,7 +4,7 @@ layout: default
 
 ## Book project
 
-*Book contract signed with Oxford University Press.*
+*Book contract signed with Oxford University Press. Final revisions ongoing.*
 
 ### Memories at War: How the Legacies of Violence Persist or Disappear
 
