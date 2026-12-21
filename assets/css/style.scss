@@ -237,8 +237,18 @@ article pre code { background: transparent; padding: 0; }
   font-size: 1.12em;
   line-height: 1.35;
 }
-.pubs-recent { border-top: 0; }
-.pubs-recent > li:last-child { border-bottom: 0; }
+/* Recent publications (home): smaller, no separating lines */
+.pubs-recent {
+  border-top: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.pubs-recent > li {
+  border-bottom: 0;
+  padding: 0;
+  margin-bottom: 18px;
+}
+.pubs-recent strong { font-size: 1.08em; }
 
 .pubbtn,
 article a.publink {
