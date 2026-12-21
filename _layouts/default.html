@@ -89,7 +89,7 @@
           var items = doc.querySelectorAll('.pubs > li');
           var list = document.querySelector('.pubs-recent');
           if (!items.length || !list) return;
-          Array.prototype.slice.call(items, 0, 3).forEach(function (li) {
+          Array.prototype.slice.call(items, 0, 2).forEach(function (li) {
             var item = li.cloneNode(true);
             item.querySelectorAll('.publink, .pubbtn, br').forEach(function (n) { n.remove(); });
             var journal = item.querySelector('a');
