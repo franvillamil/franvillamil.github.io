@@ -6,21 +6,13 @@ layout: default
 
 ### Graduate
 
-- **Applied Quantitative Methods for the Social Sciences II** (Spring term, 2026-).
-  - [MA in Social Sciences](https://ic3jm.es/en/postgraduates/master-degree-social-sciences/), UC3M/Juan Linz Institute.
-  - [Course website](https://franvillamil.github.io/AQM2)
-  - [Syllabus](https://raw.githack.com/franvillamil/syllabi/master/current/syllabus_quant.pdf)
+- **Applied Quantitative Methods for the Social Sciences II** (Spring, 2026-)<br/><a class="publink" href="https://franvillamil.github.io/AQM2" target="_blank">Website</a> <a class="publink" href="https://raw.githack.com/franvillamil/syllabi/master/current/syllabus_quant.pdf" target="_blank">Syllabus</a>
 
-- **Research Design** (Fall term, 2022-).
-  - [MA in Computational Social Science](https://ic3jm.es/en/postgraduates/master-in-computational-social-sciences/), UC3M/Juan Linz Institute.
-  - [Course website](https://franvillamil.github.io/res_design)
-  - [Syllabus](https://raw.githack.com/franvillamil/syllabi/master/current/syllabus_research_design.pdf)
+- **Research Design** (Fall, 2022-)<br/><a class="publink" href="https://franvillamil.github.io/res_design" target="_blank">Website</a> <a class="publink" href="https://raw.githack.com/franvillamil/syllabi/master/current/syllabus_research_design.pdf" target="_blank">Syllabus</a>
 
 ### Undergraduate
 
-- **Política mundial.** (Spring term, 2026-).
-  - [Course website](https://franvillamil.github.io/pol_mundial)
-  - [Syllabus](https://raw.githack.com/franvillamil/syllabi/master/current/syllabus_political_mundial.pdf)
+- **Política mundial** (Spring, 2026-)<br/><a class="publink" href="https://franvillamil.github.io/pol_mundial" target="_blank">Website</a> <a class="publink" href="https://raw.githack.com/franvillamil/syllabi/master/current/syllabus_political_mundial.pdf" target="_blank">Syllabus</a>
 
 ### Past courses
 
