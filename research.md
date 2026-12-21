@@ -19,6 +19,7 @@ layout: default
 * **Mobilizing memories: The social conditions of the long-term impact of victimization**. [*Journal of Peace Research*, 2021](https://doi.org/10.1177/0022343320912816). <br/><a class="publink" href="https://nbviewer.org/github/franvillamil/franvillamil.github.io/blob/master/files/pubs/2021_Villamil_preprint.pdf" target="_blank">PDF</a> <a class="publink" href="./pubs/2021_villamil.html">details</a>
 * **The double logic of internal purges: New evidence from Francoist Spain** (with Laia Balcells). [*Nationalism and Ethnic Politics*, 2020](https://doi.org/10.1080/13537113.2020.1795451). <br/><a class="publink" href="https://nbviewer.org/github/franvillamil/franvillamil.github.io/blob/master/files/pubs/2020_Balcells_Villamil_preprint.pdf" target="_blank">PDF</a> <a class="publink" href="./pubs/2020_balcells_villamil.html">details</a>
 * **Civilian victimization and ethnic civil war** (with Lars-Erik Cederman, Simon Hug, and Livia Schubiger). [*Journal of Conflict Resolution*, 2020](https://doi.org/10.1177/0022002719898873). <br/><a class="publink" href="https://nbviewer.org/github/franvillamil/franvillamil.github.io/blob/master/files/pubs/2020_Cederman_etal_preprint.pdf" target="_blank">PDF</a> <a class="publink" href="./pubs/2020_cederman_et_al.html">details</a>
+{: .pubs}
 
 ### Book chapters
 

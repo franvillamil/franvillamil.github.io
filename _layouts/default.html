@@ -5,12 +5,8 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,600&display=swap">
-
-    <link rel="stylesheet" href="{{ "/css/social-circles.min.css" | relative_url }}">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+    <link rel="preload" href="{{ "/assets/fonts/Newsreader.woff2" | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="{{ "/assets/fonts/HankenGrotesk.woff2" | relative_url }}" as="font" type="font/woff2" crossorigin>
 
     {% seo %}
     <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
@@ -24,43 +20,48 @@
 
     <main class="page">
       <header class="site-header">
-        <div class="identity-minimal">
-          <a class="name" href="{{ "/" | relative_url }}">Francisco Villamil</a>
-          <div class="affil">
-            Department of Social Sciences<br/>
-            Universidad Carlos III de Madrid<br/>
-            <span class="email-protect" data-u="francisco.villamil" data-d="uc3m.es"></span>
-          </div>
-        </div>
-        <nav class="site-nav">
+        <a class="name" href="{{ "/" | relative_url }}">Francisco Villamil</a>
+        <nav class="site-nav" aria-label="Main">
           <a href="{{ "/" | relative_url }}"            {% if is_home %}aria-current="page"{% endif %}>About</a>
-          <a href="{{ cv_url }}" target="_blank" rel="noopener">CV</a>
           <a href="{{ "/research.html" | relative_url }}" {% if page.url contains "/research" %}aria-current="page"{% endif %}>Publications</a>
-          <a href="{{ "/book.html" | relative_url }}"     {% if page.url contains "/book" %}aria-current="page"{% endif %}>Book</a>
+          <a href="{{ "/book.html" | relative_url }}"     {% if page.url contains "/book" %}aria-current="page"{% endif %}>Book Project</a>
           <a href="{{ "/teaching.html" | relative_url }}" {% if page.url contains "/teaching" %}aria-current="page"{% endif %}>Teaching</a>
           <a href="{{ "/data.html" | relative_url }}"     {% if page.url contains "/data" %}aria-current="page"{% endif %}>Data &amp; Code</a>
           <a href="{{ "/media.html" | relative_url }}"    {% if page.url contains "/media" %}aria-current="page"{% endif %}>Media</a>
+          <a href="{{ cv_url }}" target="_blank" rel="noopener">CV</a>
         </nav>
       </header>
 
-      <article>
-        {% if is_home %}
-        <div class="about-contact">
-          <div class="social">
-            <a class="icon-github" href="https://github.com/franvillamil" target="_blank" rel="noopener" aria-label="GitHub"></a>
-            <a class="ai ai-google-scholar" href="https://scholar.google.com/citations?user=G10YqfQAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar"></a>
-            <a href="https://bsky.app/profile/franvillamil.bsky.social" target="_blank" rel="noopener" aria-label="Bluesky">
-              <svg viewBox="-50 -50 430 390" aria-hidden="true"><path d="M180 141.964C163.699 110.262 119.308 51.1817 78.0347 22.044C38.4971 -5.86834 23.414 -1.03207 13.526 3.43594C2.08093 8.60755 0 26.1785 0 36.5164C0 46.8542 5.66748 121.272 9.36416 133.694C21.5786 174.738 65.0603 188.607 105.104 184.156C107.151 183.852 109.227 183.572 111.329 183.312C109.267 183.642 107.19 183.924 105.104 184.156C46.4204 192.847 -5.69621 214.233 62.6582 290.33C137.848 368.18 165.705 273.637 180 225.702C194.295 273.637 210.76 364.771 295.995 290.33C360 225.702 313.58 192.85 254.896 184.158C252.81 183.926 250.733 183.645 248.671 183.315C250.773 183.574 252.849 183.855 254.896 184.158C294.94 188.61 338.421 174.74 350.636 133.697C354.333 121.275 360 46.8568 360 36.519C360 26.1811 357.919 8.61012 346.474 3.43851C336.586 -1.02949 321.503 -5.86576 281.965 22.0466C240.692 51.1843 196.301 110.262 180 141.964Z"/></svg>
-            </a>
-            <a class="ai ai-clarivate-square" href="https://www.webofscience.com/wos/author/rid/AAO-7373-2021" target="_blank" rel="noopener" aria-label="Web of Science"></a>
+      {% if is_home %}
+      <article class="home">
+        <div class="home-grid">
+          <aside class="home-side" aria-label="Contact">
+            <img class="about-photo" src="{{ "/files/photo.JPG" | relative_url }}" alt="Francisco Villamil" />
+            <div class="contact-card">
+              <p>Department of Social Sciences<br/>Universidad Carlos III de Madrid<br/><span class="email-protect" data-u="francisco.villamil" data-d="uc3m.es"></span></p>
+              <div class="social">
+            <a href="https://github.com/franvillamil" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+            <a href="https://scholar.google.com/citations?user=G10YqfQAAAAJ&amp;hl=en" target="_blank" rel="noopener" aria-label="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"/></svg></a>
+            <a href="https://bsky.app/profile/franvillamil.bsky.social" target="_blank" rel="noopener" aria-label="Bluesky"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 10.8c-1.087-2.114-4.046-6.053-6.798-7.995C2.566.944 1.561 1.266.902 1.565.139 1.908 0 3.08 0 3.768c0 .69.378 5.65.624 6.479.815 2.736 3.713 3.66 6.383 3.364.136-.02.275-.039.415-.056-.138.022-.276.04-.415.056-3.912.58-7.387 2.005-2.83 7.078 5.013 5.19 6.87-1.113 7.823-4.308.953 3.195 2.05 9.271 7.733 4.308 4.267-4.308 1.172-6.498-2.74-7.078a8.741 8.741 0 0 1-.415-.056c.14.017.279.036.415.056 2.67.297 5.568-.628 6.383-3.364.246-.828.624-5.79.624-6.478 0-.69-.139-1.861-.902-2.206-.659-.298-1.664-.62-4.3 1.24C16.046 4.748 13.087 8.687 12 10.8Z"/></svg></a>
+            <a href="https://www.webofscience.com/wos/author/rid/AAO-7373-2021" target="_blank" rel="noopener" aria-label="Web of Science"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11.262 18a20.588 20.588 0 0 0 3.246-1.476 20.954 20.954 0 0 0 2.852-2.064A14.46 14.46 0 0 0 19.82 12c.328.328.622.688.884 1.082.328.394.592.786.788 1.18.262.46.524.886.786 1.28.198.458.394.884.59 1.278a23.172 23.172 0 0 1-2.654 2.46 38.765 38.765 0 0 1-2.952 1.966A29.612 29.612 0 0 1 10.574 24l-.788-1.18c-.26-.46-.524-.886-.786-1.28-.209-.42-.406-.846-.59-1.278l-.59-1.376A20.4 20.4 0 0 0 11.26 18h.002zm2.754-16.918a29.61 29.61 0 0 1 3.246 1.574c.984.59 1.968 1.246 2.952 1.966a47.566 47.566 0 0 1 2.654 2.46c-.196.46-.392.886-.59 1.28-.26.458-.524.884-.786 1.278a6.16 6.16 0 0 1-.788 1.18c-.273.409-.568.803-.884 1.18a18.072 18.072 0 0 0-2.46-2.558 20.936 20.936 0 0 0-2.852-2.064 20.4 20.4 0 0 0-6.688-2.36l.59-1.38c.196-.392.394-.82.59-1.278l.786-1.18.788-1.18c1.18.262 2.328.622 3.442 1.082zm-7.574 18c-.524.066-1.016.1-1.474.1H3.492c-.46 0-.92-.034-1.378-.1a34.28 34.28 0 0 1-.786-3.54 32.942 32.942 0 0 1 0-7.18c.196-1.18.46-2.33.786-3.444l1.378-.196h1.476c.46 0 .95.032 1.474.098l1.378.196-.59 1.77c-.262.984-.46 2-.59 3.05-.066.984-.1 2-.1 3.05.066 1.048.198 2.064.394 3.048.262 1.05.558 2.034.886 2.952-.46.13-.92.196-1.378.196z"/></svg></a>
+              </div>
+            </div>
+          </aside>
+
+          <div class="home-text">
+            {{ content }}
+
+            <h4>Recent publications</h4>
+            <ul class="pubs pubs-recent"></ul>
+            <p><a class="more" href="{{ "/research.html" | relative_url }}">All publications</a></p>
           </div>
         </div>
-
-        <img class="about-photo" src="{{ "/files/photo.JPG" | relative_url }}" alt="Francisco Villamil" />
-        {% endif %}
-
+      </article>
+      {% else %}
+      <article>
         {{ content }}
       </article>
+      {% endif %}
     </main>
 
     <script>
@@ -76,5 +77,28 @@
         });
       })();
     </script>
+
+    {% if is_home %}
+    <script>
+      // Recent publications: the first three items of the list tagged {: .pubs}
+      // in research.md, so the home page updates by itself.
+      fetch('{{ "/research.html" | relative_url }}')
+        .then(function (r) { return r.ok ? r.text() : Promise.reject(); })
+        .then(function (html) {
+          var doc = new DOMParser().parseFromString(html, 'text/html');
+          var items = doc.querySelectorAll('.pubs > li');
+          var list = document.querySelector('.pubs-recent');
+          if (!items.length || !list) return;
+          Array.prototype.slice.call(items, 0, 3).forEach(function (li) {
+            var item = li.cloneNode(true);
+            item.querySelectorAll('.publink, .pubbtn, br').forEach(function (n) { n.remove(); });
+            var journal = item.querySelector('a');
+            if (journal) journal.parentNode.insertBefore(document.createElement('br'), journal);
+            list.appendChild(item);
+          });
+        })
+        .catch(function () {});
+    </script>
+    {% endif %}
   </body>
 </html>
